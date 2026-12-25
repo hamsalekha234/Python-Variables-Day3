@@ -1,0 +1,148 @@
+## 🐍 Python Variables
+
+A **variable** in Python is a name used to store a value.
+
+### 1. Creating a variable
+
+You don't need to declare the variable type separately.
+
+```python
+name = "Hamsa"
+age = 20
+height = 5.4
+```
+
+Here:
+
+- `name` → variable containing `"Hamsa"`
+- `age` → variable containing `20`
+- `height` → variable containing `5.4`
+
+### 2. Printing variables
+
+```python
+name = "Hamsa"
+age = 20
+
+print(name)
+print(age)
+```
+
+Output:
+```text
+Hamsa
+20
+```
+
+You can also print text and variables together:
+
+```python
+name = "Hamsa"
+age = 20
+
+print("My name is", name)
+print("My age is", age)
+```
+
+### 3. Different types of variables
+
+```python
+name = "Hamsa"       # String (str)
+age = 20             # Integer (int)
+height = 5.4         # Float (float)
+is_student = True    # Boolean (bool)
+```
+
+You can check the type using `type()`:
+
+```python
+age = 20
+print(type(age))
+```
+
+Output:
+
+```text
+<class 'int'>
+```
+
+### 4. Changing a variable
+
+A variable's value can be changed:
+
+```python
+age = 20
+print(age)
+
+age = 21
+print(age)
+```
+
+Output:
+
+```text
+20
+21
+```
+
+### 5. Multiple variables
+
+You can create several variables in one line:
+
+```python
+name, age, city = "Hamsa", 20, "Bengaluru"
+
+print(name)
+print(age)
+print(city)
+```
+
+### 6. Variable naming rules
+
+✅ Valid:
+
+```python
+name = "Hamsa"
+student_age = 20
+marks1 = 95
+```
+
+❌ Invalid:
+
+```python
+1name = "Hamsa"      # Cannot start with a number
+student-age = 20     # Hyphen is not allowed
+class = "Python"     # class is a Python keyword
+```
+
+Python variable names are **case-sensitive**:
+
+```python
+age = 20
+Age = 30
+
+print(age)   # 20
+print(Age)   # 30
+```
+
+### ⭐ Simple example
+
+```python
+name = "Hamsa"
+age = 20
+course = "Python"
+
+print("Name:", name)
+print("Age:", age)
+print("Course:", course)
+```
+
+Think of a variable like a **labeled box**:
+
+```text
+name  →  "Hamsa"
+age   →  20
+marks →  95
+```
+
+You give the box a name, and Python stores the value inside it.
