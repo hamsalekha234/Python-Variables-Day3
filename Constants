@@ -1,0 +1,72 @@
+## 🐍 Constants in Python
+
+A **constant** is a value that is intended to **stay unchanged** throughout a program.
+
+Unlike some languages, Python does **not** have a special `const` keyword.
+
+Instead, Python programmers use **UPPERCASE names** to indicate that a variable should be treated as a constant.
+
+### Example
+
+```python
+PI = 3.14159
+GRAVITY = 9.8
+DAYS_IN_WEEK = 7
+```
+
+Here, `PI`, `GRAVITY`, and `DAYS_IN_WEEK` are considered constants.
+
+### Example program
+
+```python
+PI = 3.14159
+radius = 5
+
+area = PI * radius * radius
+
+print("Area =", area)
+```
+
+Output:
+
+```text
+Area = 78.53975
+```
+
+### ⚠️ Important point
+
+Python **does allow** you to change a constant:
+
+```python
+PI = 3.14
+PI = 4
+print(PI)
+```
+
+Output:
+
+```text
+4
+```
+
+Python doesn't prevent this. The uppercase name is simply a **programming convention** telling other programmers:
+
+> "Don't change this value."
+
+### Variable vs Constant
+
+| Variable | Constant |
+|---|---|
+| Usually lowercase | Usually UPPERCASE |
+| Value can change | Intended not to change |
+| `age = 20` | `PI = 3.14159` |
+| `student_name = "Hamsa"` | `MAX_MARKS = 100` |
+
+**Easy way to remember:**
+
+```python
+age = 20          # Variable
+MAX_MARKS = 100   # Constant
+```
+
+So, **variables can change; constants are intended to remain the same.**
