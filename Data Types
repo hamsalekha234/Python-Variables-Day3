@@ -1,0 +1,182 @@
+## 🐍 Python Data Types
+
+A **data type** tells Python what kind of value a variable contains.
+
+For example:
+
+```python
+age = 20
+name = "Hamsa"
+```
+
+Here, `age` is an **integer** and `name` is a **string**.
+
+### Main Python Data Types
+
+| Data Type | Meaning | Example |
+|---|---|---|
+| `int` | Whole numbers | `age = 20` |
+| `float` | Decimal numbers | `price = 99.50` |
+| `complex` | Complex numbers | `z = 3 + 2j` |
+| `str` | Text | `name = "Hamsa"` |
+| `bool` | True or False | `is_student = True` |
+| `list` | Ordered, changeable collection | `marks = [90, 85, 95]` |
+| `tuple` | Ordered, unchangeable collection | `days = ("Mon", "Tue")` |
+| `set` | Unordered collection of unique values | `nums = {1, 2, 3}` |
+| `dict` | Key-value pairs | `student = {"name": "Hamsa", "age": 20}` |
+| `NoneType` | No value | `result = None` |
+
+### 1. Integer (`int`)
+
+Whole numbers:
+
+```python
+age = 20
+marks = 95
+temperature = -5
+```
+
+### 2. Float (`float`)
+
+Numbers with decimal points:
+
+```python
+price = 99.50
+height = 5.6
+```
+
+### 3. String (`str`)
+
+Text enclosed in quotes:
+
+```python
+name = "Hamsa"
+college = 'ABC College'
+```
+
+### 4. Boolean (`bool`)
+
+Only two values:
+
+```python
+is_student = True
+is_passed = False
+```
+
+### 5. List (`list`)
+
+A collection of values that **can be changed**:
+
+```python
+marks = [90, 85, 95]
+
+marks[0] = 100
+
+print(marks)
+```
+
+Output:
+
+```text
+[100, 85, 95]
+```
+
+### 6. Tuple (`tuple`)
+
+A collection that **cannot be changed**:
+
+```python
+days = ("Monday", "Tuesday", "Wednesday")
+```
+
+### 7. Set (`set`)
+
+Stores **unique values**:
+
+```python
+numbers = {1, 2, 3, 3, 4}
+
+print(numbers)
+```
+
+Output:
+
+```text
+{1, 2, 3, 4}
+```
+
+### 8. Dictionary (`dict`)
+
+Stores data as **key-value pairs**:
+
+```python
+student = {
+    "name": "Hamsa",
+    "age": 20,
+    "marks": 95
+}
+
+print(student["name"])
+```
+
+Output:
+
+```text
+Hamsa
+```
+
+### 9. None (`NoneType`)
+
+Represents the absence of a value:
+
+```python
+result = None
+```
+
+### 🔍 Checking the data type
+
+Use the `type()` function:
+
+```python
+age = 20
+name = "Hamsa"
+height = 5.5
+
+print(type(age))
+print(type(name))
+print(type(height))
+```
+
+Output:
+
+```text
+<class 'int'>
+<class 'str'>
+<class 'float'>
+```
+
+### ⭐ Easy classification
+
+```text
+Numbers
+ ├── int
+ ├── float
+ └── complex
+
+Text
+ └── str
+
+True/False
+ └── bool
+
+Collections
+ ├── list
+ ├── tuple
+ ├── set
+ └── dict
+
+No value
+ └── None
+```
+
+
