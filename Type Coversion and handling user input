@@ -1,0 +1,272 @@
+# 🐍 Type Conversion & Handling User Input in Python
+
+These are two important concepts when starting Python.
+
+---
+
+## 1. Handling User Input
+
+Python uses the `input()` function to take information from the user.
+
+### Basic example
+
+```python
+name = input("Enter your name: ")
+
+print("Hello", name)
+```
+
+If the user enters:
+
+```text
+Hamsa
+```
+
+Output:
+
+```text
+Hello Hamsa
+```
+
+### ⚠️ Important: `input()` always returns a string
+
+Even if the user enters a number:
+
+```python
+age = input("Enter your age: ")
+
+print(type(age))
+```
+
+If the user enters `20`, the output is:
+
+```text
+<class 'str'>
+```
+
+So, if you want to perform mathematical calculations, you need **type conversion**.
+
+---
+
+# 2. Type Conversion
+
+**Type conversion** means changing one data type into another.
+
+Python provides functions such as:
+
+```python
+int()
+float()
+str()
+bool()
+```
+
+### String → Integer
+
+```python
+age = "20"
+
+age = int(age)
+
+print(age)
+print(type(age))
+```
+
+Output:
+
+```text
+20
+<class 'int'>
+```
+
+### String → Float
+
+```python
+price = "99.50"
+
+price = float(price)
+
+print(price)
+```
+
+Output:
+
+```text
+99.5
+```
+
+### Number → String
+
+```python
+age = 20
+
+age_text = str(age)
+
+print(type(age_text))
+```
+
+Output:
+
+```text
+<class 'str'>
+```
+
+---
+
+# 3. Taking Integer Input
+
+Instead of:
+
+```python
+age = input("Enter your age: ")
+```
+
+Use:
+
+```python
+age = int(input("Enter your age: "))
+
+print(age)
+print(type(age))
+```
+
+Now `age` will be an `int`.
+
+### Example
+
+```python
+num1 = int(input("Enter first number: "))
+num2 = int(input("Enter second number: "))
+
+sum = num1 + num2
+
+print("Sum =", sum)
+```
+
+If the user enters:
+
+```text
+10
+20
+```
+
+Output:
+
+```text
+Sum = 30
+```
+
+---
+
+# 4. Taking Float Input
+
+```python
+price = float(input("Enter the price: "))
+
+print("Price =", price)
+```
+
+For example:
+
+```text
+Enter the price: 99.50
+Price = 99.5
+```
+
+---
+
+# 5. Different Input Types
+
+```python
+name = input("Enter your name: ")
+age = int(input("Enter your age: "))
+height = float(input("Enter your height: "))
+```
+
+Now:
+
+```text
+name   → str
+age    → int
+height → float
+```
+
+---
+
+# 6. Example: Student Details
+
+```python
+name = input("Enter your name: ")
+age = int(input("Enter your age: "))
+marks = float(input("Enter your marks: "))
+
+print("Name:", name)
+print("Age:", age)
+print("Marks:", marks)
+```
+
+---
+
+# 7. Converting Multiple Values
+
+You can take multiple numbers in one line.
+
+```python
+a, b = map(int, input("Enter two numbers: ").split())
+
+print(a + b)
+```
+
+If the user enters:
+
+```text
+10 20
+```
+
+Output:
+
+```text
+30
+```
+
+Here:
+
+```python
+input()
+```
+
+takes the input as text.
+
+```python
+.split()
+```
+
+separates the values.
+
+```python
+map(int, ...)
+```
+
+converts each value into an integer.
+
+---
+
+## ⭐ Common Type Conversion Functions
+
+| Function | Converts to | Example |
+|---|---|---|
+| `int()` | Integer | `int("25")` → `25` |
+| `float()` | Float | `float("25.5")` → `25.5` |
+| `str()` | String | `str(25)` → `"25"` |
+| `bool()` | Boolean | `bool(1)` → `True` |
+
+### Remember this:
+
+```python
+name = input()                    # String
+
+age = int(input())                # Integer
+
+price = float(input())            # Float
+```
+
