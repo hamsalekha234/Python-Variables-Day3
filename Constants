@@ -68,5 +68,3 @@ Python doesn't prevent this. The uppercase name is simply a **programming conven
 age = 20          # Variable
 MAX_MARKS = 100   # Constant
 ```
-
-So, **variables can change; constants are intended to remain the same.**
